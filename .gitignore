@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.worktrees/
+worktrees/
+.venv/
+.conda/
+env/
+
+# Results and data (only reports go to github)
+runs/
+model/*.pt
+data/*.pt
+data/*.csv
+data/*.pkl
+data/*.h5ad
+data/*.zip
+data/*.txt
+data/demo/
+data/rnaseq/
+notebooks/
+
+# Large docs
+docs/*.pdf

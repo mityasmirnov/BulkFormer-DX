@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite BulkFormer (Kang et al.) and, for the diagnostics toolkit (bulkformer_dx), this repository."
+title: "BulkFormer-DX: diagnostics toolkit (bulkformer_dx) for anomaly detection on bulk RNA-seq with the BulkFormer foundation model"
+authors:
+  - family-names: Smirnov
+    given-names: Dmitrii
+    orcid: "https://orcid.org/0000-0002-5802-844X"
+    affiliation: "Helmholtz Munich; Technical University of Munich (TUM)"
+version: 0.1.0.dev0
+license: MIT
+repository-code: "https://github.com/mityasmirnov/BulkFormer-DX"
+type: software
+references:
+  - type: article
+    title: "A large-scale foundation model for bulk transcriptomes"
+    authors:
+      - family-names: Kang
+        given-names: Boming
+      - family-names: Fan
+        given-names: Rui
+      - family-names: Yi
+        given-names: Meizheng
+      - family-names: Cui
+        given-names: Chunmei
+      - family-names: Cui
+        given-names: Qinghua
+    journal: "bioRxiv"
+    doi: "10.1101/2025.06.11.659222"
+    year: 2025
+    url: "https://github.com/KangBoming/BulkFormer"
